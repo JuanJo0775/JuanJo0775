@@ -8,6 +8,12 @@
   "_comment": "Curado a mano: cuales repos salen, en que orden, con que titulo y que etiquetas de tecnologia. La descripcion, el enlace y el demo NO van aca: se leen de la API de GitHub. Si quieres cambiar una descripcion, editala en el repo y el README se actualiza solo.",
   "projects": [
     {
+      "repo": "Sistema_valora_B",
+      "pair": "Sistema_valora_F",
+      "title": "Valora",
+      "tech": "NestJS · PostgreSQL · React · Vite · TypeScript"
+    },
+    {
       "repo": "Sistema_Inventario_ICM_B",
       "pair": "Sistema_Inventario_ICM_F",
       "title": "Sistema Inventario ICM",
@@ -25,14 +31,9 @@
       "tech": "Django · JavaScript"
     },
     {
-      "repo": "Ascii_generator",
-      "title": "ASCII Generator",
-      "tech": "JavaScript · Python"
-    },
-    {
-      "repo": "Sistema-rutas-del-campus",
-      "title": "Sistema de rutas del campus",
-      "tech": "JavaScript · Java"
+      "repo": "casilla",
+      "title": "Casilla",
+      "tech": "Python · FastAPI · Next.js · TypeScript"
     }
   ]
 }
