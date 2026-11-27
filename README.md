@@ -74,58 +74,65 @@ $ ls ./proyectos --sort=recent
 <tr valign="top">
   <td width="6%"><code>01</code></td>
   <td width="40%">
-    <b>Sistema Inventario ICM</b><br>
-    <sub>Sistema de inventario y operaciones para Import Corporal Medical. Contenerizado y con CI/CD.</sub>
+    <b>Valora</b><br>
+    <sub>Plataforma colaborativa para comparar precios de tiendas de barrio, minimercados y supermercados de Armenia y el Quindío.</sub>
   </td>
-  <td width="30%"><sub><code>Django · DRF · React · Vite · TypeScript</code></sub></td>
+  <td width="30%"><sub><code>NestJS · PostgreSQL · React · Vite · TypeScript</code></sub></td>
   <td width="24%" align="right">
     <sub>
-    <a href="https://github.com/JuanJo0775/Sistema_Inventario_ICM_B">backend</a> ·
-    <a href="https://github.com/JuanJo0775/Sistema_Inventario_ICM_F">frontend</a> ·
-    <a href="https://sistema-inventario-icm-f.vercel.app">demo</a>
+    <a href="https://github.com/JuanJo0775/valora">proyecto</a> ·
+    <a href="https://www.valoora.app">demo</a>
     </sub>
   </td>
 </tr>
 <tr valign="top">
   <td><code>02</code></td>
   <td>
-    <b>FlashNotes</b><br>
-    <sub>App de notas y flashcards. API y cliente en repos separados.</sub>
+    <b>Sistema Inventario ICM</b><br>
+    <sub>Sistema de inventario y operaciones. Proyecto académico en equipo, Mejor Proyecto Nuclear de V semestre.</sub>
   </td>
-  <td><sub><code>Next.js · Node · TypeScript</code></sub></td>
+  <td><sub><code>Django · DRF · React · Vite · TypeScript</code></sub></td>
   <td align="right">
     <sub>
-    <a href="https://github.com/JuanJo0775/flashnotes-backend">backend</a> ·
-    <a href="https://github.com/JuanJo0775/flashnotes-frontend">frontend</a>
+    <a href="https://github.com/JuanJo0775/sistema-inventario-icm">proyecto</a> ·
+    <a href="https://sistema-inventario-icm-f.vercel.app">demo</a>
     </sub>
   </td>
 </tr>
 <tr valign="top">
   <td><code>03</code></td>
   <td>
-    <b>MeloSport</b><br>
-    <sub>E-commerce deportivo.</sub>
+    <b>FlashNotes</b><br>
+    <sub>Proyecto personal de entretenimiento: API REST y cliente web con estética de terminal.</sub>
   </td>
-  <td><sub><code>Django · JavaScript</code></sub></td>
-  <td align="right"><sub><a href="https://github.com/JuanJo0775/MeloSport">repo</a></sub></td>
+  <td><sub><code>Express · MongoDB · Next.js · TypeScript</code></sub></td>
+  <td align="right">
+    <sub>
+    <a href="https://github.com/JuanJo0775/flashnotes">proyecto</a>
+    </sub>
+  </td>
 </tr>
 <tr valign="top">
   <td><code>04</code></td>
   <td>
-    <b>ASCII Generator</b><br>
-    <sub>Convierte imágenes en arte ASCII.</sub>
+    <b>MeloSport</b><br>
+    <sub>Sistema de inventario para una tienda de artículos deportivos.</sub>
   </td>
-  <td><sub><code>JavaScript · Python</code></sub></td>
-  <td align="right"><sub><a href="https://github.com/JuanJo0775/Ascii_generator">repo</a></sub></td>
+  <td><sub><code>Python · Django</code></sub></td>
+  <td align="right"><sub><a href="https://github.com/JuanJo0775/MeloSport">repo</a></sub></td>
 </tr>
 <tr valign="top">
   <td><code>05</code></td>
   <td>
-    <b>Sistema de rutas del campus</b><br>
-    <sub>Rutas y navegación dentro del campus.</sub>
+    <b>Casilla</b><br>
+    <sub>De la foto de la planilla de notas al sistema, en minutos. Vitrina del proyecto (código privado).</sub>
   </td>
-  <td><sub><code>JavaScript · Java</code></sub></td>
-  <td align="right"><sub><a href="https://github.com/JuanJo0775/Sistema-rutas-del-campus">repo</a></sub></td>
+  <td><sub><code>Python · FastAPI · Next.js · TypeScript</code></sub></td>
+  <td align="right">
+    <sub>
+    <a href="https://github.com/JuanJo0775/casilla">proyecto</a>
+    </sub>
+  </td>
 </tr>
 </table>
 
