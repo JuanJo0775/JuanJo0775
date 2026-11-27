@@ -48,13 +48,13 @@ $ cat ./ahora.txt
 ```
 $ tree ./stack
 
-  lenguajes ·······  java   python   typescript   javascript   c#
+  lenguajes ·······  java   python   typescript   javascript
   frontend ········  react   next   react-native   vite   html   css
-  backend ·········  django   flask   node   express   nestjs   spring   .net
-  datos ···········  postgresql   mysql   mongodb   sqlite   firebase   supabase
+  backend ·········  django   flask   node   express   nestjs   spring
+  datos ···········  postgresql   mongodb   supabase
   infra ···········  docker   github-actions   vercel   render   apache   git
   pruebas ·········  tdd   testing-library   mockito
-  otros ···········  graphql   jwt   latex   arduino   powershell   notion
+  otros ···········  jwt   latex   powershell   notion
 ```
 
 <div align="center">
@@ -74,65 +74,58 @@ $ ls ./proyectos --sort=recent
 <tr valign="top">
   <td width="6%"><code>01</code></td>
   <td width="40%">
-    <b>Valora</b><br>
-    <sub>Plataforma colaborativa para comparar precios de tiendas de barrio, minimercados y supermercados de Armenia y el Quindío.</sub>
+    <b>Sistema Inventario ICM</b><br>
+    <sub>Sistema de inventario y operaciones para Import Corporal Medical. Contenerizado y con CI/CD.</sub>
   </td>
-  <td width="30%"><sub><code>NestJS · PostgreSQL · React · Vite · TypeScript</code></sub></td>
+  <td width="30%"><sub><code>Django · DRF · React · Vite · TypeScript</code></sub></td>
   <td width="24%" align="right">
     <sub>
-    <a href="https://github.com/JuanJo0775/valora">proyecto</a> ·
-    <a href="https://www.valoora.app">demo</a>
+    <a href="https://github.com/JuanJo0775/Sistema_Inventario_ICM_B">backend</a> ·
+    <a href="https://github.com/JuanJo0775/Sistema_Inventario_ICM_F">frontend</a> ·
+    <a href="https://sistema-inventario-icm-f.vercel.app">demo</a>
     </sub>
   </td>
 </tr>
 <tr valign="top">
   <td><code>02</code></td>
   <td>
-    <b>Sistema Inventario ICM</b><br>
-    <sub>Sistema de inventario y operaciones. Proyecto académico en equipo, Mejor Proyecto Nuclear de V semestre.</sub>
+    <b>FlashNotes</b><br>
+    <sub>App de notas y flashcards. API y cliente en repos separados.</sub>
   </td>
-  <td><sub><code>Django · DRF · React · Vite · TypeScript</code></sub></td>
+  <td><sub><code>Next.js · Node · TypeScript</code></sub></td>
   <td align="right">
     <sub>
-    <a href="https://github.com/JuanJo0775/sistema-inventario-icm">proyecto</a> ·
-    <a href="https://sistema-inventario-icm-f.vercel.app">demo</a>
+    <a href="https://github.com/JuanJo0775/flashnotes-backend">backend</a> ·
+    <a href="https://github.com/JuanJo0775/flashnotes-frontend">frontend</a>
     </sub>
   </td>
 </tr>
 <tr valign="top">
   <td><code>03</code></td>
   <td>
-    <b>FlashNotes</b><br>
-    <sub>Proyecto personal de entretenimiento: API REST y cliente web con estética de terminal.</sub>
+    <b>MeloSport</b><br>
+    <sub>E-commerce deportivo.</sub>
   </td>
-  <td><sub><code>Express · MongoDB · Next.js · TypeScript</code></sub></td>
-  <td align="right">
-    <sub>
-    <a href="https://github.com/JuanJo0775/flashnotes">proyecto</a>
-    </sub>
-  </td>
+  <td><sub><code>Django · JavaScript</code></sub></td>
+  <td align="right"><sub><a href="https://github.com/JuanJo0775/MeloSport">repo</a></sub></td>
 </tr>
 <tr valign="top">
   <td><code>04</code></td>
   <td>
-    <b>MeloSport</b><br>
-    <sub>Sistema de inventario para una tienda de artículos deportivos.</sub>
+    <b>ASCII Generator</b><br>
+    <sub>Convierte imágenes en arte ASCII.</sub>
   </td>
-  <td><sub><code>Python · Django</code></sub></td>
-  <td align="right"><sub><a href="https://github.com/JuanJo0775/MeloSport">repo</a></sub></td>
+  <td><sub><code>JavaScript · Python</code></sub></td>
+  <td align="right"><sub><a href="https://github.com/JuanJo0775/Ascii_generator">repo</a></sub></td>
 </tr>
 <tr valign="top">
   <td><code>05</code></td>
   <td>
-    <b>Casilla</b><br>
-    <sub>De la foto de la planilla de notas al sistema, en minutos. Vitrina del proyecto (código privado).</sub>
+    <b>Sistema de rutas del campus</b><br>
+    <sub>Rutas y navegación dentro del campus.</sub>
   </td>
-  <td><sub><code>Python · FastAPI · Next.js · TypeScript</code></sub></td>
-  <td align="right">
-    <sub>
-    <a href="https://github.com/JuanJo0775/casilla">proyecto</a>
-    </sub>
-  </td>
+  <td><sub><code>JavaScript · Java</code></sub></td>
+  <td align="right"><sub><a href="https://github.com/JuanJo0775/Sistema-rutas-del-campus">repo</a></sub></td>
 </tr>
 </table>
 
@@ -183,7 +176,7 @@ $ cat ./contacto
 [![correo](https://img.shields.io/badge/correo-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juanjo0731a@gmail.com)
 [![instagram](https://img.shields.io/badge/instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/juan_nar_)
 [![github](https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JuanJo0775)
-[![linkedin](https://img.shields.io/badge/linkedin-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-jose-naranjo-bocanegra-375673449/)
+[![linkedin](https://img.shields.io/badge/linkedin-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-jose-naranjo)
 
 <!-- Mastodon: el link que traía GPRM estaba roto (tenía espacios en el handle).
      Si usas Mastodon, pega abajo tu handle real y descomenta la línea:
